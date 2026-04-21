@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: pink;
+    background-image: url('img Blue/back.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container {
+    text-align: center;
+    padding-top: 50px;
+    /* Add a solid or semi-transparent background for readability */
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black background */
+    padding: 20px;
+    border-radius: 10px;
+    width: 70%;
+    margin: 0 auto;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header button {
+    margin: 0 15px;
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    background-color: #444;
+    color: pink;
+    cursor: pointer;
+}
+
+header button:hover {
+    background-color: #666;
+}
+
+.content {
+    margin-top: 50px;
+    background-color: rgba(255, 255, 255, 0.2); /* Adds a translucent background for the content */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+p {
+    font-size: 20px;
+}
+.bottom-image{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.bottom-image img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
